@@ -1,0 +1,6 @@
+{
+  "name": "Scribbler Hub",
+  "description": "The premier animation pipeline management suite, fan club dashboard, and creative hub for Scribbler Entertainment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

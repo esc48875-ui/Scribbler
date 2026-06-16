@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Hanken+Grotesk:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Hanken Grotesk', sans-serif;
+  --font-display: 'Sora', sans-serif;
+  
+  --spacing-margin-mobile: 16px;
+  --spacing-margin-desktop: 48px;
+  --spacing-xl: 64px;
+  --spacing-lg: 40px;
+  --spacing-md: 24px;
+  --spacing-sm: 16px;
+  --spacing-xs: 8px;
+  --spacing-base: 4px;
+
+  /* Configure the signature Kinetic Ink Palette variables mapped for Tailwind v4 */
+  --color-background: var(--bg-color);
+  --color-on-background: var(--text-color);
+  --color-surface: var(--surface-color);
+  --color-surface-container: var(--surface-color-container);
+  --color-surface-container-low: var(--surface-color-low);
+  --color-surface-container-high: var(--surface-color-high);
+  --color-surface-container-highest: var(--surface-color-highest);
+  --color-surface-container-lowest: var(--surface-color-lowest);
+  --color-on-surface: var(--on-surface-color);
+  --color-on-surface-variant: var(--on-surface-variant-color);
+  
+  --color-primary: #ffb690;
+  --color-primary-container: #f97316;
+  --color-on-primary-container: #582200;
+  --color-secondary: #ffe083;
+  --color-secondary-container: #eec200;
+  --color-tertiary: #93ccff;
+  --color-tertiary-container: #00a2f4;
+  --color-outline: #a78b7d;
+  --color-outline-variant: #584237;
+  --color-error: #ffb4ab;
+  --color-error-container: #93000a;
+}
+
+/* Light & Dark Modes variable definitions */
+:root {
+  /* LIGHT MODE (Default fallback or switcher) */
+  --bg-color: #fbf6f0;
+  --text-color: #1e110b;
+  --surface-color: #ffffff;
+  --surface-color-container: #f6efe9;
+  --surface-color-low: #fdfaf7;
+  --surface-color-high: #eddcd1;
+  --surface-color-highest: #e0cca3;
+  --surface-color-lowest: #fcf9f5;
+  --on-surface-color: #2a160d;
+  --on-surface-variant-color: #5d463b;
+}
+
+.dark {
+  /* DARK MODE (Kinetic Ink Cinematic Default) */
+  --bg-color: #1c110b;
+  --text-color: #f6ded3;
+  --surface-color: #251913;
+  --surface-color-container: #291d16;
+  --surface-color-low: #1c110b;
+  --surface-color-high: #352720;
+  --surface-color-highest: #40322a;
+  --surface-color-lowest: #160c06;
+  --on-surface-color: #f6ded3;
+  --on-surface-variant-color: #e0c0b1;
+}
+
+/* Page transitions, fonts, and scrollbars */
+html, body {
+  font-family: var(--font-sans);
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  padding: 0;
+  margin: 0;
+}
+
+html, body, div, header, nav, footer, section, article, p, h1, h2, h3, h4, span, button, input, select, textarea {
+  transition: color 0.3s cubic-bezier(0.4, 0, 0.2, 1), 
+              background-color 0.3s cubic-bezier(0.4, 0, 0.2, 1), 
+              border-color 0.3s cubic-bezier(0.4, 0, 0.2, 1),
+              box-shadow 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Global button focus ring */
+button:focus-visible, input:focus-visible, select:focus-visible {
+  outline: 2px solid #f97316;
+  outline-offset: 2px;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-outline-variant);
+  border-radius: 9999px;
+}
